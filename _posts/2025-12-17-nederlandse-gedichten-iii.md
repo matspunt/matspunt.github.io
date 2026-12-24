@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Gedichten III"
-categories: [ Poetry ]
+categories: [ Poëzie ]
 image: assets/images/diogo-nunes-unsplash.jpg
 ---
 

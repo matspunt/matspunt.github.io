@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Gedichten I"
-categories: [ Poetry ]
+categories: [ Poëzie ]
 image: assets/images/cartoon-rose.jpg
 ---
 

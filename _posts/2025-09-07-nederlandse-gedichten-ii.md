@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Gedichten II"
-categories: [ Poetry ]
+categories: [ Poëzie ]
 image: assets/images/europeana.jpg
 ---
 

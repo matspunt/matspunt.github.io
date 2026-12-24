@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Gedichten IV"
-categories: [ Poetry ]
+categories: [ Poëzie ]
 image: assets/images/art-attack--BUWHvWDHm0-unsplash.jpg
 ---
 
@@ -61,23 +61,24 @@ zonder sturing of magnetisch kompas.
 
 ---
 
-**zelfspot**<br> 
-wij zijn door hoop getekend,<br>
-op het scherpst van de snede<br> 
-gesplitst en hebben berekend,<br> 
-alles wat we vreesden gemeden.<br>  
+**neerslachtige buien**<br>
+van die dagen waarin valentie haar betekenis verliest -<br> 
+goed, kwaad, blij, boos, allemaal hetzelfde en hetzelfde<br>
+en hetzelfde en hetzelfde, word ik gek, gek, gek van <br>
+niets, mijn eigen nietigheid, het onvermogen mezelf<br>
+aan anderen over te brengen. lusteloosheid heeft <br>
+er weinig mee te maken, het is overvloed aan wensen, <br>
+verlangens, te veel willen voor een mensenleven. <br>
 
-wij zijn van schroom genezen,<br> 
-maakten luchtkastelen in het zand,<br> 
-hebben aan de wereld bewezen,<br> 
-dat ons vaartuig zelden is gestrand.<br> 
+ik ben jaloers op meeuwen die krijsen en vreugde<br>
+voelen om een stukje kibbeling, stadsduiven die<br>
+alleen maar hoeven te koeren en kakken, honden<br>
+die kwispelen als de deurklink omslaat, katten die<br>
+dutten onder de overkoepelende schaduw van<br>
+een asociaal grote auto - gedomesticeerde dieren zijn<br>
+de grote overwinnaars van evolutie; zij leven in ons<br>
+comfort zonder het gewicht van een loden bewustzijn.<br> 
 
-wij zijn met sensatie verloofd,<br>
-verslaafd aan winden die gieren<br> 
-tot de lantaarn flikkert en dooft,<br>
-duisternis ons moet bestieren.<br>  
-
-ach, wij zijn van weinig overtuigd<br> 
-dan wat we actief deden verhullen;<br> 
-het verdriet hebben we toegejuicht,<br>
-en leed—zo bitter!—was om te smullen. 
+tijdens deze dagen verwordt stad tot woestijn, vallen<br> 
+symmetrische korrels door mijn bezwete handen,<br> 
+ploeter ik zonder verkoeling door kilometers zand. 
