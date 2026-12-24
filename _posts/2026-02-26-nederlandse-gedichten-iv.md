@@ -3,6 +3,7 @@ layout: post
 title:  "Gedichten IV"
 categories: [ Poëzie ]
 image: assets/images/art-attack--BUWHvWDHm0-unsplash.jpg
+tags: [sticky]
 ---
 
 Ik stond recent stil bij het feit dat ik een mastergraad in de moleculaire biologie bezit, en hier verder weinig meer mee doe. Een groot deel van mijn leven heb ik veel tijd en energie gestoken in het doorgronden van biologische systemen en heb ik dit zelfs in de wetenschap mogen toepassen. Ik blijf het bijzonder vinden dat we onze samenleving zo ingericht hebben dat er veel mensen zijn die opgeleid worden met bepaalde kennis en vervolgens op een plek eindigen waar die kennis totaal niet toegepast wordt. Uiteraard is de meerwaarde van een (universitaire) opleiding boven alles het structureren van de geest en het opdoen van intellectuele discipline, en zouden we dit als doel op zichzelf kunnen beschouwen. Toch wringt het wel eens bij mij dat mijn hoofd volgestouwd is met biologische kennis en ik verder geen uitlaatklep voor die kennis heb. Zo is het gedicht 'biologische drangen' tot stand gekomen. De wisselwerking tussen wetenschap en filosofie heb ik namelijk altijd fascinerend gevonden. Onze wereld lijkt geobsedeerd te zijn door het empirische, het meetbare en het cijfermatige interpreteren van onze realiteit. Ergens past deze zienswijze totaal niet bij mijn aard...
